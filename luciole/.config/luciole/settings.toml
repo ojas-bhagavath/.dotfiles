@@ -3,7 +3,7 @@ schema_version = 1
 [browser]
 always_show_status_bar = true
 density = "comfortable"
-grid_icon_size = 128
+grid_icon_size = 96
 preview_width = 300
 show_hidden = true
 show_preview = false
