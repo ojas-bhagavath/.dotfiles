@@ -12,4 +12,4 @@ sidebar_width = 300
 thumbnail_cache_mib = 256
 thumbnail_max_file_mib = 256
 thumbnail_policy = "all"
-view_mode = "grid"
+view_mode = "list"
