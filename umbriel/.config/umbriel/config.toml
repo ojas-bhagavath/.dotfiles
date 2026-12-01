@@ -31,7 +31,7 @@ new_toward_cursor = true
 "Mod+N" = "spawn neovide"
 "Mod+P" = "spawn keepassxc"
 "Mod+Return" = "spawn kitty"
-"Mod+S" = "spawn sioyek --new-window"
+"Mod+S" = "spawn readest"
 "Mod+Shift+E" = "spawn luciole"
 "Mod+T" = "spawn kitty"
 "Mod+Shift+O" = "spawn obsidian"
@@ -153,4 +153,8 @@ follows_focus = true
 follows_mouse = "sloppy"
 
 [output.eDP-1]
+position = [0, 0]
+workspace_axis = "horizontal"
+[output.DP-1]
+position = [-320, -1440]
 workspace_axis = "horizontal"
