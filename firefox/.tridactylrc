@@ -84,7 +84,7 @@ set searchurls.hypr https://wiki.hypr.land/
 
 " search engines
 set searchurls.1337x https://1337x.to/search/%s/1/
-set searchurls.aa https://annas-archive.org/search?q=%s
+set searchurls.aa https://annas-archive.gl/search?q=%s
 set searchurls.abb https://audiobookbay.is/?s=%s&tt=1
 set searchurls.am https://www.amazon.com/s?k=%s
 set searchurls.ami https://www.amazon.in/s?k=%s
