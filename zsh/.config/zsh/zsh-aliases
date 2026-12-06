@@ -50,3 +50,4 @@ alias ta="tmux attach-session"
 
 # nvim configs
 alias nvim-lazy="NVIM_APPNAME=LazyVim nvim"
+alias nativim="NVIM_APPNAME=nativim nvim"
