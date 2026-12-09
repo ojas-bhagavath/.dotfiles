@@ -149,6 +149,7 @@ options = "caps:escape_shifted_capslock"
 [input.touchpad]
 natural_scroll = true
 [input.cursor]
+size = 28
 follows_focus = true
 [input.focus]
 follows_mouse = "sloppy"
