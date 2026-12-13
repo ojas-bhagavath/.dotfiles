@@ -155,12 +155,15 @@ follows_focus = true
 [input.focus]
 follows_mouse = "sloppy"
 
-[output.eDP-1]
+[output."Samsung Electric Company U28E590 HTPK804559"]
+mode = "3840x2160@60"
+scale = 1.5
 position = [0, 0]
-workspace_axis = "horizontal"
-[output.DP-1]
-position = [-320, -1440]
-workspace_axis = "horizontal"
+
+[output."Chimei Innolux Corporation 0x14D5 Unknown"]
+mode = "1920x1080@60"
+scale = 1.0
+position = [320, 1440]
 
 [effects]
 border = "pulse"
