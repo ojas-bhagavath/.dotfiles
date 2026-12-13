@@ -157,6 +157,7 @@ follows_mouse = "sloppy"
 
 [output."Samsung Electric Company U28E590 HTPK804559"]
 mode = "3840x2160@60"
+workspace_axis = "horizontal"
 scale = 1.5
 position = [0, 0]
 
