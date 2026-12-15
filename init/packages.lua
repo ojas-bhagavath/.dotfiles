@@ -4,7 +4,6 @@ return {
 		{ name = "adobe-source-sans-fonts", desc = "Sans-serif font family for user interface environments" },
 		{ name = "adobe-source-serif-fonts", desc = "Serif typeface designed to complement Source Sans" },
 		{ name = "adw-gtk-theme", desc = "gtk theme needed for noctalia templates" },
-		{ name = "ark", desc = "KDE archive management software" },
 		{ name = "asciinema", desc = "Records and shares terminal sessions", config = "asciinema" },
 		{ name = "base", desc = "Minimal package set for a base Arch installation" },
 		{ name = "base-devel", desc = "Tools needed to build Arch packages (makepkg, etc.)" },
@@ -73,11 +72,11 @@ return {
 		},
 		{ name = "gvfs", desc = "filesystem management utility for gnome-based file managers" },
 		{ name = "gvfs-mtp", desc = "android mtp stuff for gnome-based file managers" },
-		{ name = "gwenview", desc = "Image viewing utility by KDE" },
 		{ name = "handlr-regex", desc = "Powerful alternative to xdg-utils written in Rust", config = "handlr" },
 		{ name = "httrack", desc = "Download entire websites" },
 		{ name = "hugo", desc = "Fast and modern static site generator" },
 		{ name = "imagemagick", desc = "An image viewing/manipulation program" },
+		{ name = "imv", desc = "A simple image viewer" },
 		{ name = "intel-media-driver", desc = "As the name says..." },
 		{
 			name = "intel-media-sdk",
@@ -237,6 +236,7 @@ return {
 		{ name = "wget", desc = "A file downloading utility" },
 		{ name = "wl-clip-persist", desc = "Keeps Wayland clipboard content after the source app closes" },
 		{ name = "wl-clipboard", desc = "Clipboard tool for wayland" },
+		{ name = "xarchiver", desc = "Utility to manage archives" },
 		{
 			name = "xdg-desktop-portal-termfilechooser-hunkyburrito-git",
 			desc = "backend to be able to use terminal file managers for browser file selection",
