@@ -1,5 +1,4 @@
 [include]
-files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
 [include.optional]
 files = ["noctalia.toml"]
 
@@ -164,14 +163,5 @@ position = [0, 0]
 [output."Samsung Electric Company U28E590 HTPK804559"]
 mode = "3840x2160@60"
 workspace_axis = "horizontal"
-scale = 1.5
-position = [-320, -1440]
-
-[output.DP-1]
-mode = "2560x1440@99.946"
-workspace_axis = "horizontal"
-scale = 1.0
-position = [-320, -1440]
-
-[effects]
-border = "pulse"
+scale = 1.25
+position = [-576, -1728]
