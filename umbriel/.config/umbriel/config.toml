@@ -167,7 +167,7 @@ workspace_axis = "horizontal"
 scale = 1.5
 position = [-320, -1440]
 
-[output."Dell Inc. DELL P3225DE GD39734"]
+[output.DP-1]
 mode = "2560x1440@99.946"
 workspace_axis = "horizontal"
 scale = 1.0
