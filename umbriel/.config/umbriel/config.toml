@@ -1,4 +1,5 @@
 [include]
+files = ["outputs.toml"]
 [include.optional]
 files = ["noctalia.toml"]
 
@@ -71,20 +72,20 @@ new_toward_cursor = true
 "F11" = "window-toggle-maximize-to-edges"
 "Mod+Shift+F" = "window-toggle-maximize"
 "Mod+F" = "window-toggle-floating"
-"Mod+Left" = "window-focus-left"
-"Mod+H" = "window-focus-left"
+"Mod+Left" = "window-focus-or-output-left"
+"Mod+H" = "window-focus-or-output-left"
 "Mod+Shift+Left" = "window-move-left"
 "Mod+Shift+H" = "window-move-left"
-"Mod+Down" = "window-focus-down"
-"Mod+J" = "window-focus-down"
+"Mod+Down" = "window-focus-or-output-down"
+"Mod+J" = "window-focus-or-output-down"
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+J" = "window-move-down"
-"Mod+Up" = "window-focus-up"
-"Mod+K" = "window-focus-up"
+"Mod+Up" = "window-focus-or-output-up"
+"Mod+K" = "window-focus-or-output-up"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+K" = "window-move-up"
-"Mod+Right" = "window-focus-right"
-"Mod+L" = "window-focus-right"
+"Mod+Right" = "window-focus-or-output-right"
+"Mod+L" = "window-focus-or-output-right"
 "Mod+Shift+Right" = "window-move-right"
 "Mod+Shift+L" = "window-move-right"
 "Mod+Shift+P" = "window-toggle-pinned"
@@ -155,15 +156,3 @@ size = 28
 follows_focus = true
 [input.focus]
 follows_mouse = "sloppy"
-
-[output."Chimei Innolux Corporation 0x14D5 Unknown"]
-mode = "1920x1080@60"
-workspace_axis = "horizontal"
-scale = 1.0
-position = [0, 0]
-
-[output."Samsung Electric Company U28E590 HTPK804559"]
-mode = "3840x2160@60"
-workspace_axis = "horizontal"
-scale = 1.25
-position = [-576, -1728]
