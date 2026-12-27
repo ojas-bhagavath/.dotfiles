@@ -10,7 +10,11 @@ scale = 1.0
 min_workspaces = 2
 workspace_axis = "horizontal"
 
+[output."Samsung Electric Company SAMSUNG Unknown"]
+enabled = true
+
 [output."Samsung Electric Company U28E590 HTPK804559"]
+enabled = true
 mode = "3840x2160@59.997"
 position = [0, 0]
 scale = 1.25

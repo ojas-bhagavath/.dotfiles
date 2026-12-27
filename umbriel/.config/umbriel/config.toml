@@ -15,8 +15,10 @@ xwayland = true
 show_cheatsheet = false
 honor_restored_maximize = false
 
+
 [events]
-lid_close = "noctalia msg session-lock"
+lid_close = "umbriel msg output-disable eDP-1 && noctalia msg session-lock"
+lid_open = "umbriel msg output-enable eDP-1"
 
 [layout]
 mode = "dwindle"
