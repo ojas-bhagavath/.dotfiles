@@ -1,11 +1,10 @@
 [include]
 files = ["outputs.toml"]
 [include.optional]
-files = ["noctalia.toml"]
+files = ["pollen-theme.toml"]
 
 [general]
 autostart = [
-  "noctalia",
   "keepassxc --minimized",
   "udiskie --tray --no-automount",
   "gnome-keyring-daemon",
@@ -17,7 +16,7 @@ honor_restored_maximize = false
 
 
 [events]
-lid_close = "umbriel msg output-disable eDP-1 && noctalia msg session-lock"
+lid_close = "umbriel msg output-disable eDP-1 && pollen-msg session-lock"
 lid_open = "umbriel msg output-enable eDP-1"
 
 [layout]
@@ -41,36 +40,37 @@ new_toward_cursor = true
 "Mod+Shift+O" = "spawn obsidian"
 
 # shell
-"Mod" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Comma" = "spawn noctalia msg settings-toggle"
-"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-"Print" = "spawn noctalia msg screenshot-region"
-"Shift+Print" = "spawn noctalia msg screenshot-window"
-"Ctrl+Print" = "spawn noctalia msg screenshot-output"
-"Ctrl+Shift+Print" = "spawn noctalia msg screenshot-all"
+"Mod" = "spawn pollen-msg panel-toggle launcher"
+"Mod+Comma" = "spawn pollen-msg settings-toggle"
+"Mod+V" = "spawn pollen-msg panel-toggle clipboard"
+"Print" = "spawn pollen-msg screenshot-region"
+"Shift+Print" = "spawn pollen-msg screenshot-window"
+"Ctrl+Print" = "spawn pollen-msg screenshot-output"
+"Ctrl+Shift+Print" = "spawn pollen-msg screenshot-all"
 "Mod+Slash" = "cheatsheet-toggle"
-"Mod+Shift+C" = "spawn noctalia msg notification-clear-active"
-"Mod+D" = "spawn noctalia msg notification-dnd-toggle"
-"XF86AudioMute" = "spawn noctalia msg volume-mute"
-"XF86AudioLowerVolume" = "spawn noctalia msg volume-down"
-"XF86AudioRaiseVolume" = "spawn noctalia msg volume-up"
-"XF86MonBrightnessDown" = "spawn noctalia msg brightness-down"
-"XF86MonBrightnessUp" = "spawn noctalia msg brightness-up"
-"XF86AudioPrev" = "spawn noctalia msg media previous"
-"XF86AudioPlay" = "spawn noctalia msg media toggle"
-"XF86AudioPause" = "spawn noctalia msg media toggle"
-"XF86AudioStop" = "spawn noctalia msg media stop"
-"XF86AudioNext" = "spawn noctalia msg media next"
+"Mod+Shift+C" = "spawn pollen-msg notification-clear-active"
+"Mod+Shift+P" = "spawn pollen-msg color-pick"
+"Mod+D" = "spawn pollen-msg notification-dnd-toggle"
+"XF86AudioMute" = "spawn pollen-msg volume-mute"
+"XF86AudioLowerVolume" = "spawn pollen-msg volume-down"
+"XF86AudioRaiseVolume" = "spawn pollen-msg volume-up"
+"XF86MonBrightnessDown" = "spawn pollen-msg brightness-down"
+"XF86MonBrightnessUp" = "spawn pollen-msg brightness-up"
+"XF86AudioPrev" = "spawn pollen-msg media previous"
+"XF86AudioPlay" = "spawn pollen-msg media toggle"
+"XF86AudioPause" = "spawn pollen-msg media toggle"
+"XF86AudioStop" = "spawn pollen-msg media stop"
+"XF86AudioNext" = "spawn pollen-msg media next"
 
 # session
-"Mod+X" = "spawn noctalia msg session lock"
-"Mod+C" = "spawn noctalia msg caffeine-toggle"
-"XF86PowerOff" = "spawn noctalia msg panel-toggle session"
+"Mod+X" = "spawn pollen-msg session lock"
+"Mod+C" = "spawn pollen-msg caffeine-toggle"
+"XF86PowerOff" = "spawn pollen-msg panel-toggle session"
 
 # window management
 "Mod+Q" = "window-close"
 "Alt+F4" = "window-close"
-"Alt+Tab" = "spawn noctalia msg window-switcher"
+"Alt+Tab" = "spawn pollen-msg window-switcher-hold output"
 "F11" = "window-toggle-maximize-to-edges"
 "Mod+Shift+F" = "window-toggle-maximize"
 "Mod+F" = "window-toggle-floating"
@@ -90,7 +90,6 @@ new_toward_cursor = true
 "Mod+L" = "window-focus-or-output-right"
 "Mod+Shift+Right" = "window-move-or-output-right"
 "Mod+Shift+L" = "window-move-or-output-right"
-"Mod+Shift+P" = "window-toggle-pinned"
 
 # workspace
 "Mod+1" = "workspace-switch --index 1"
@@ -127,7 +126,7 @@ action = "overview-toggle"
 [hot_corners.top_right]
 enabled = true
 delay_ms = 300
-action = "spawn noctalia msg panel-toggle launcher"
+action = "spawn pollen-msg panel-toggle launcher"
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
